@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+aiosqlite>=0.20,<1
+aiohttp>=3.9,<4
+beautifulsoup4>=4.12,<5
+lxml>=5.2,<7
+APScheduler>=3.10,<4
+python-dotenv>=1.0,<2

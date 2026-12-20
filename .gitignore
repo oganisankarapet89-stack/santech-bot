@@ -1,0 +1,11 @@
+# Секреты и локальные данные — в Git не попадают
+.env
+*.db
+*.db-shm
+*.db-wal
+data/
+bot*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
